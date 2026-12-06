@@ -2,7 +2,7 @@ package pr_22.z3;
 
 import pr_22.z1.RpnCalculator;
 
-/** Dependency-free tests so the project can be compiled with a plain JDK. */
+
 public final class RpnCalculatorTest {
     private int passed;
     public static void main(String[] args) { new RpnCalculatorTest().run(); }

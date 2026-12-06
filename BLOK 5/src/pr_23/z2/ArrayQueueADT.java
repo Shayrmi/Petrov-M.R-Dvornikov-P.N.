@@ -1,6 +1,5 @@
 package pr_23.z2;
 
-/** ADT implementation: every operation receives the queue instance explicitly. */
 public final class ArrayQueueADT<E> {
     // Инвариант: 0 <= size <= elements.length; логический порядок начинается с head.
     private Object[] elements;
@@ -22,13 +21,13 @@ public final class ArrayQueueADT<E> {
         queue.size++;
     }
 
-    @SuppressWarnings("unchecked")
+
     public static <E> E element(ArrayQueueADT<E> queue) {
         checkNotEmpty(queue);
         return (E) queue.elements[queue.head];
     }
 
-    @SuppressWarnings("unchecked")
+
     public static <E> E dequeue(ArrayQueueADT<E> queue) {
         checkNotEmpty(queue);
         E result = (E) queue.elements[queue.head];

@@ -5,7 +5,7 @@ import java.util.HashSet;
 import java.util.Set;
 import java.util.TreeSet;
 
-/** Задание 1: преобразование HashSet в TreeSet. */
+
 public final class Main {
     private Main() { }
 

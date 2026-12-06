@@ -10,22 +10,22 @@ public final class TextDocument implements IDocument {
     private File file;
     private boolean modified;
 
-    @Override public String getContent() { return content; }
-    @Override public void setContent(String content) {
+    public String getContent() { return content; }
+    public void setContent(String content) {
         this.content = content == null ? "" : content;
         modified = true;
     }
-    @Override public boolean isModified() { return modified; }
-    @Override public File getFile() { return file; }
+    public boolean isModified() { return modified; }
+    public File getFile() { return file; }
 
-    @Override public void load(File file) throws IOException {
+    public void load(File file) throws IOException {
         if (file == null) throw new IllegalArgumentException("Файл не задан");
         content = Files.readString(file.toPath(), StandardCharsets.UTF_8);
         this.file = file;
         modified = false;
     }
 
-    @Override public void save(File file) throws IOException {
+    public void save(File file) throws IOException {
         if (file == null) throw new IllegalArgumentException("Файл не задан");
         Files.writeString(file.toPath(), content, StandardCharsets.UTF_8);
         this.file = file;

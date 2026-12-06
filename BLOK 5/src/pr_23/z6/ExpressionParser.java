@@ -1,6 +1,6 @@
 package pr_23.z6;
 
-/** Recursive-descent parser. Parsing is linear in the length of the input. */
+
 public final class ExpressionParser {
     private String input;
     private int position;

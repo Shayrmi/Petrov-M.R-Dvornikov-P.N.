@@ -4,7 +4,7 @@ import java.util.PriorityQueue;
 import java.util.Set;
 import java.util.TreeSet;
 
-/** Демонстрация Set и очереди с приоритетом из 10 элементов (задание 4). */
+
 public final class Main {
     private Main() { }
 

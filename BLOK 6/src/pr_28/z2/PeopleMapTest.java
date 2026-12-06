@@ -2,7 +2,7 @@ package pr_28.z2;
 
 import java.util.HashMap;
 
-/** Автоматические проверки задания 2; при успехе ничего не выводит. */
+
 public final class PeopleMapTest {
     private PeopleMapTest() { }
 

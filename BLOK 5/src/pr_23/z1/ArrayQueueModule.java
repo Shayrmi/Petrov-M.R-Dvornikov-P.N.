@@ -1,6 +1,5 @@
 package pr_23.z1;
 
-/** Module implementation: one queue is stored in static class fields. */
 public final class ArrayQueueModule {
     // Инвариант: 0 <= size <= elements.length; head указывает на первый элемент,
     // элементы очереди занимают size ячеек по кругу начиная с head.

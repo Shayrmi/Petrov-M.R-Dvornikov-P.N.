@@ -8,6 +8,6 @@ public abstract class BinaryOperation implements Expression {
         this.left = left;
         this.right = right;
     }
-    @Override public final int evaluate(int x) { return apply(left.evaluate(x), right.evaluate(x)); }
+    public final int evaluate(int x) { return apply(left.evaluate(x), right.evaluate(x)); }
     protected abstract int apply(int a, int b);
 }

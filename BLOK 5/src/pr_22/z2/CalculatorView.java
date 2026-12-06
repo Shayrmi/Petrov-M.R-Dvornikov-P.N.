@@ -6,7 +6,6 @@ import java.awt.event.ActionListener;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
-/** Swing view. It only displays controls; actions are handled by the controller. */
 public final class CalculatorView {
     private final JFrame frame = new JFrame("RPN-калькулятор");
     private final JTextField display = new JTextField();

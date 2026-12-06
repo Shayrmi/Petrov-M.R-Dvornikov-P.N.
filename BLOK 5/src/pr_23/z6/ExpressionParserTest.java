@@ -30,5 +30,5 @@ public final class ExpressionParserTest {
             passed++;
         }
     }
-    @FunctionalInterface private interface Throwing { void run() throws Exception; }
+    private interface Throwing { void run() throws Exception; }
 }

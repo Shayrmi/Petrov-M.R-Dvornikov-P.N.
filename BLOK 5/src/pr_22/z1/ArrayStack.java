@@ -2,7 +2,6 @@ package pr_22.z1;
 
 import java.util.NoSuchElementException;
 
-/** A small dynamically growing stack used by the RPN calculator. */
 public final class ArrayStack<E> {
     private Object[] elements = new Object[8];
     private int size;
@@ -19,7 +18,7 @@ public final class ArrayStack<E> {
         elements[size++] = value;
     }
 
-    @SuppressWarnings("unchecked")
+
     public E pop() {
         if (isEmpty()) {
             throw new NoSuchElementException("Невозможно выполнить POP для пустого стека");
@@ -30,7 +29,7 @@ public final class ArrayStack<E> {
         return value;
     }
 
-    @SuppressWarnings("unchecked")
+
     public E peek() {
         if (isEmpty()) {
             throw new NoSuchElementException("Стек пуст");

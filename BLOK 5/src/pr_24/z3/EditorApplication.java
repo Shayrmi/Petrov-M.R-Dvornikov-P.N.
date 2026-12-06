@@ -7,7 +7,7 @@ import java.awt.*;
 import java.io.File;
 import java.io.IOException;
 
-/** Editor framework depends only on IDocument and ICreateDocument abstractions. */
+
 public final class EditorApplication extends JFrame {
     private final ICreateDocument factory;
     private final JTextArea textArea = new JTextArea();

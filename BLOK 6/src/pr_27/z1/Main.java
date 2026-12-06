@@ -1,6 +1,5 @@
 package pr_27.z1;
 
-/** Демонстрация заданий 1–3 практической работы № 27. */
 public final class Main {
     private Main() { }
 

@@ -3,7 +3,7 @@ package pr_22.z2;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 
-/** Controller in MVC: translates button presses into model/view operations. */
+
 public final class CalculatorController implements ActionListener {
     private final CalculatorModel model;
     private final CalculatorView view;

@@ -1,6 +1,6 @@
 package pr_23.z4;
 
-/** FIFO queue implemented with a singly linked list. */
+
 public final class LinkedQueue<E> extends AbstractQueue<E> {
     private static final class Node<E> {
         private final E value;
@@ -11,16 +11,16 @@ public final class LinkedQueue<E> extends AbstractQueue<E> {
     private Node<E> head;
     private Node<E> tail;
 
-    @Override
+
     protected void enqueueImpl(E element) {
         Node<E> node = new Node<>(element);
         if (tail == null) head = tail = node;
         else { tail.next = node; tail = node; }
     }
 
-    @Override protected E elementImpl() { return head.value; }
+    protected E elementImpl() { return head.value; }
 
-    @Override
+
     protected E dequeueImpl() {
         E result = head.value;
         head = head.next;
@@ -28,5 +28,5 @@ public final class LinkedQueue<E> extends AbstractQueue<E> {
         return result;
     }
 
-    @Override protected void clearImpl() { head = null; tail = null; }
+    protected void clearImpl() { head = null; tail = null; }
 }

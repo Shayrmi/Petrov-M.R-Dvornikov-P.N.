@@ -4,10 +4,6 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
 
-/**
- * Словарь на основе хеш-таблицы с разрешением коллизий методом цепочек.
- * Методы названы в соответствии с заданием практической работы № 27.
- */
 public final class Hashtab<V> {
     private static final int DEFAULT_CAPACITY = 16;
     private static final double MAX_LOAD_FACTOR = 0.75;
@@ -31,10 +27,6 @@ public final class Hashtab<V> {
         hashtabInit();
     }
 
-    /**
-     * hashtabHash: одинаковые строки всегда получают одинаковый индекс
-     * в пределах текущей ёмкости таблицы.
-     */
     public int hashtabHash(String key) {
         Objects.requireNonNull(key, "Ключ не может быть null");
         int hash = key.hashCode();
@@ -42,17 +34,13 @@ public final class Hashtab<V> {
         return (hash & 0x7fffffff) % buckets.length;
     }
 
-    /** hashtabInit: создаёт пустую таблицу начальной ёмкости. */
-    @SuppressWarnings("unchecked")
+
     public void hashtabInit() {
         buckets = (Entry<V>[]) new Entry[DEFAULT_CAPACITY];
         size = 0;
     }
 
-    /**
-     * hashtabAdd: добавляет пару ключ-значение. Если ключ уже есть,
-     * заменяет его значение. Коллизии обрабатываются цепочками.
-     */
+
     public void hashtabAdd(String key, V value) {
         Objects.requireNonNull(key, "Ключ не может быть null");
         Objects.requireNonNull(value, "Значение не может быть null");
@@ -74,7 +62,6 @@ public final class Hashtab<V> {
         size++;
     }
 
-    /** hashtabLookup: возвращает значение по ключу или null, если ключа нет. */
     public V hashtabLookup(String key) {
         Objects.requireNonNull(key, "Ключ не может быть null");
         int index = hashtabHash(key);
@@ -86,7 +73,7 @@ public final class Hashtab<V> {
         return null;
     }
 
-    /** hashtabDelete: удаляет пару и возвращает её значение; при отсутствии возвращает null. */
+
     public V hashtabDelete(String key) {
         Objects.requireNonNull(key, "Ключ не может быть null");
         int index = hashtabHash(key);
@@ -149,7 +136,7 @@ public final class Hashtab<V> {
         }
     }
 
-    @Override
+
     public String toString() {
         StringBuilder result = new StringBuilder("{");
         boolean first = true;

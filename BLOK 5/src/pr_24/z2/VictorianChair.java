@@ -7,6 +7,6 @@ public final class VictorianChair implements Chair {
         this.age = age;
     }
     public int getAge() { return age; }
-    @Override public String getName() { return "Викторианский стул"; }
-    @Override public String toString() { return getName() + " (возраст: " + age + " лет)"; }
+    public String getName() { return "Викторианский стул"; }
+    public String toString() { return getName() + " (возраст: " + age + " лет)"; }
 }

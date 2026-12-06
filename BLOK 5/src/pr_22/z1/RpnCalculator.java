@@ -1,6 +1,5 @@
 package pr_22.z1;
 
-/** Calculates expressions written in Reverse Polish Notation. */
 public final class RpnCalculator {
     public double evaluate(String expression) {
         if (expression == null || expression.isBlank()) {

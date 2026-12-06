@@ -7,7 +7,7 @@ final class BinaryOperation implements TripleExpression {
     BinaryOperation(TripleExpression left, char operation, TripleExpression right) {
         this.left = left; this.operation = operation; this.right = right;
     }
-    @Override public int evaluate(int x, int y, int z) throws EvaluationException {
+    public int evaluate(int x, int y, int z) throws EvaluationException {
         int a = left.evaluate(x, y, z);
         int b = right.evaluate(x, y, z);
         try {

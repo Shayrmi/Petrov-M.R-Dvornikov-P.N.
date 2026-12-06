@@ -1,6 +1,6 @@
 package pr_24.z1;
 
-/** Complex number a + bi. */
+
 public final class Complex {
     private final double real;
     private final double imaginary;
@@ -26,7 +26,7 @@ public final class Complex {
         return new Complex((real * other.real + imaginary * other.imaginary) / denominator,
                 (imaginary * other.real - real * other.imaginary) / denominator);
     }
-    @Override public String toString() {
+    public String toString() {
         return real + (imaginary < 0 ? " - " + (-imaginary) : " + " + imaginary) + "i";
     }
 }

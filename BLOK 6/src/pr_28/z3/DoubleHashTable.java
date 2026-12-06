@@ -2,11 +2,6 @@ package pr_28.z3;
 
 import java.util.Objects;
 
-/**
- * Хеш-таблица с вещественными ключами (double), разрешение коллизий —
- * открытая адресация с линейным пробированием.
- * Поддерживает отрицательные числа и автоматически увеличивает ёмкость.
- */
 public final class DoubleHashTable<V> {
     private static final byte EMPTY = 0;
     private static final byte OCCUPIED = 1;
@@ -43,7 +38,6 @@ public final class DoubleHashTable<V> {
         values[index] = value;
     }
 
-    @SuppressWarnings("unchecked")
     public V get(double key) {
         validateKey(key);
         int index = findExisting(key);
@@ -55,7 +49,7 @@ public final class DoubleHashTable<V> {
         return findExisting(key) >= 0;
     }
 
-    @SuppressWarnings("unchecked")
+
     public V remove(double key) {
         validateKey(key);
         int index = findExisting(key);
@@ -81,7 +75,7 @@ public final class DoubleHashTable<V> {
         allocate(DEFAULT_CAPACITY);
     }
 
-    /** Возвращает индекс для ключа в текущей таблице. */
+
     public int hash(double key) {
         validateKey(key);
         long bits = Double.doubleToLongBits(normalizeZero(key));

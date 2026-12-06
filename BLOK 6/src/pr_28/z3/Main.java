@@ -1,6 +1,5 @@
 package pr_28.z3;
 
-/** Задание 3: демонстрация хеш-таблицы с вещественными ключами. */
 public final class Main {
     private Main() { }
 
